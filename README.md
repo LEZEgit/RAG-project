@@ -1,6 +1,7 @@
-# Enterprise Agentic RAG (Scalable Pipeline)
+# RAG-project
+> Built for High-Scale Enterprise Document Intelligence.
 
-A production-grade, enterprise-level RAG system built with **LangGraph**, **Portkey LLM Gateway**, and **Gemini Embeddings**. The system distinguishes between technical "True Data" and random "Noisy Data" using semantic re-ranking, history-aware planning, and NeMo Guardrails for input/output safety.
+A RAG system built with **LangGraph**, **Portkey LLM Gateway**, and **Gemini Embeddings**. The system distinguishes between technical "True Data" and random "Noisy Data" using semantic re-ranking, history-aware planning, and NeMo Guardrails for input/output safety.
 
 ## Key Features
 
@@ -162,7 +163,3 @@ streamlit run evals/app.py
 | 10 | [Evals](docs/10_EVALS.md) | RAGAS metrics theory and token budget |
 | 11 | [Evals Pipeline](docs/11_EVALS_PIPELINE.md) | Live eval pipeline and Streamlit demo |
 
----
-
-*Built for High-Scale Enterprise Document Intelligence.*
-# RAG-project
